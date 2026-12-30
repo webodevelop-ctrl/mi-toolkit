@@ -1,0 +1,8 @@
+{
+  "name": "mi-toolkit",
+  "version": "1.0.0",
+  "description": "Kit de desarrollo con skills, agentes y hooks para generar código, revisarlo y auditar su seguridad.",
+  "author": {
+    "name": "webodevelop-ctrl"
+  }
+}

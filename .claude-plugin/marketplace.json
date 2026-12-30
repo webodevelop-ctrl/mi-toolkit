@@ -1,0 +1,13 @@
+{
+  "name": "mis-plugins",
+  "owner": {
+    "name": "webodevelop-ctrl"
+  },
+  "description": "Plugins de webodevelop-ctrl para desarrollar con Claude Code.",
+  "plugins": [
+    {
+      "name": "mi-toolkit",
+      "source": "./"
+    }
+  ]
+}
