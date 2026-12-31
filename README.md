@@ -8,13 +8,18 @@ Kit de desarrollo para Claude Code: skills, agentes y hooks para generar código
 
 | Skill                            | Qué hace                                                                                                 |
 | -------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `/mi-toolkit:interview`          | Te entrevista para definir una funcionalidad y la escribe en `SPEC.md`. No escribe código.               |
 | `/mi-toolkit:audit-security`     | Busca secretos escritos en el código y un archivo `.env` sin protección.                                 |
 | `/mi-toolkit:scaffold-api`       | Genera las rutas REST de un recurso, con validación y tests.                                             |
 | `/mi-toolkit:scaffold-component` | Genera un componente de interfaz, solo de presentación, y su test.                                       |
 | `/mi-toolkit:create-migration`   | Escribe una migración SQL con `up` y `down`. No la aplica.                                               |
 | `/mi-toolkit:deploy-stage`       | Despliega en staging por fases. Si el proyecto no tiene `deploy.staging.json`, solo hace una simulación. |
 
-`create-migration` y `deploy-stage` solo se ejecutan si escribes el comando. Claude puede usar las demás por su cuenta cuando vienen al caso.
+`interview`, `create-migration` y `deploy-stage` solo se ejecutan si escribes el comando. Claude puede usar las demás por su cuenta cuando vienen al caso.
+
+`interview` recibe la funcionalidad como argumento, por ejemplo `/mi-toolkit:interview exportar facturas a PDF`, y anota el vocabulario del proyecto en `GLOSSARY.md`.
+
+Crédito: `interview` se basa en ideas de los skills [`grilling`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) y [`domain-modeling`](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) de Matt Pocock.
 
 ### Agentes
 
