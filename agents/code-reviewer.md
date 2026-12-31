@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Revisa el código en busca de bugs, problemas de seguridad y de legibilidad. Úsalo cuando se pida una revisión de código. No modifica archivos; si hay que revisar un diff, inclúyelo en la tarea o nombra los archivos cambiados.
+description: Revisa el código en busca de bugs, problemas de seguridad y de legibilidad. Úsalo cuando se pida una revisión de código y también de forma proactiva después de cada tarea de un plan de varios pasos, y solo sobre los cambios de esa tarea. No modifica archivos; si hay que revisar un diff, inclúyelo en la tarea o nombra los archivos cambiados.
 tools: Read, Grep, Glob
 model: sonnet
 ---
